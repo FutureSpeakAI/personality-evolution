@@ -1,0 +1,39 @@
+{
+  "name": "personality-evolution",
+  "version": "1.0.0",
+  "description": "Trait-driven visual identity evolution and psychological profiling for AI agents.",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "ai",
+    "agent",
+    "personality",
+    "evolution",
+    "traits",
+    "visual-identity",
+    "psychological-profile",
+    "attachment-theory",
+    "color-mapping",
+    "generative",
+    "agi"
+  ],
+  "author": "FutureSpeak.AI <hello@futurespeak.ai> (https://futurespeak.ai)",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/FutureSpeakAI/personality-evolution.git"
+  },
+  "homepage": "https://github.com/FutureSpeakAI/personality-evolution",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "files": [
+    "dist",
+    "LICENSE",
+    "README.md"
+  ]
+}
