@@ -1,3 +1,5 @@
+> **This project now lives on in [Agent-Friday](https://github.com/FutureSpeakAI/Agent-Friday), archived 2026-10-11.**
+
 # personality-evolution
 
 **Trait-driven visual identity evolution and psychological profiling for AI agents.**
